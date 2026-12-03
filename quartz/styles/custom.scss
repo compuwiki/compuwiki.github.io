@@ -2,6 +2,139 @@
 
 // put your custom CSS here!
 
+// Illustrated essays — "AI as a Tree" (cssclasses: tree-essay).
+// The inline SVGs paint with these variables; ink, background and lines follow
+// Quartz's light/dark theme, the botanical colours stay fixed.
+.tree-essay {
+  --ink: var(--dark);
+  --dim: var(--darkgray);
+  --bg: var(--light);
+  --line: var(--lightgray);
+  --card: color-mix(in srgb, var(--lightgray) 45%, var(--light));
+  --l1: #7cc47f;
+  --l2: #58a865;
+  --l3: #3c8a4d;
+  --trunk: #8a6040;
+  --trunk2: #5e3f27;
+  --soil: #6f4c31;
+  --grape: #6a2c7d;
+  --grape2: #8f48a6;
+  --sap: #f0c04f;
+  --water: #9fd3e6;
+
+  figure.tree-fig {
+    margin: 1.5rem 0;
+  }
+
+  figure svg,
+  .tree-sizes svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  // base.scss paints every <text> darkgray; let labels take their group's
+  // fill instead. Labels with their own colour set it in style="fill:…".
+  svg text {
+    font-family: var(--bodyFont);
+    fill: inherit;
+  }
+
+  figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9em;
+    color: var(--darkgray);
+  }
+
+  .tree-hero svg {
+    border-radius: 12px;
+  }
+
+  .tree-narrow svg {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .tree-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 0.75rem;
+    margin: 1.25rem 0;
+
+    figure {
+      margin: 0;
+      padding: 0.6rem 0.6rem 0.75rem;
+      background: var(--card);
+      border-radius: 12px;
+    }
+
+    figcaption {
+      color: var(--dim);
+    }
+
+    figcaption b {
+      display: block;
+      color: var(--ink);
+    }
+  }
+
+  .tree-strip-3 {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+
+  .tree-sizes {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.6rem;
+    align-items: end;
+    margin: 1.25rem 0;
+    border-bottom: 3px solid var(--soil);
+  }
+
+  .tree-sap {
+    animation: tree-rise 3.2s linear infinite;
+    transform-box: fill-box;
+  }
+
+  .tree-grow {
+    transform-origin: 530px 236px;
+    animation: tree-grow 3.2s ease-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tree-sap,
+    .tree-grow {
+      animation: none;
+    }
+  }
+}
+
+@keyframes tree-rise {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-330px);
+    opacity: 0;
+  }
+}
+
+@keyframes tree-grow {
+  0%,
+  55% {
+    transform: scale(0);
+  }
+  75%,
+  100% {
+    transform: scale(1);
+  }
+}
+
 // Icon badges — used in the AI Coding Tools comparison table
 .icon-badge {
   display: inline-flex;

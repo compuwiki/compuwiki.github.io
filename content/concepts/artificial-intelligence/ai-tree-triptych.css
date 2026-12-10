@@ -1,0 +1,378 @@
+/* AI as a Tree — interactive triptych. Page colours follow the wiki's light/dark
+   theme (data-theme set by the script); the three painted panels keep their own
+   dawn, day and night colours in both themes, like a painting on a wall. */
+:root {
+  --bg: #faf8f8;
+  --ink: #2b2b2b;
+  --dim: #555555;
+  --line: #e2ded8;
+  --frame: #2b2219;
+  --focus: #284b63;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #161618;
+  --ink: #ebebec;
+  --dim: #b8b8b8;
+  --line: #393639;
+  --focus: #7b97aa;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161618;
+    --ink: #ebebec;
+    --dim: #b8b8b8;
+    --line: #393639;
+    --focus: #7b97aa;
+    color-scheme: dark;
+  }
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+body {
+  font:
+    16px/1.5 Figtree,
+    system-ui,
+    sans-serif;
+}
+.wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.intro {
+  flex: 1 1 420px;
+}
+h1 {
+  font:
+    400 clamp(26px, 3.4vw, 36px) / 1.1 "Young Serif",
+    Georgia,
+    serif;
+  margin: 0 0 6px;
+}
+.intro p {
+  margin: 0;
+  color: var(--dim);
+  max-width: 70ch;
+}
+.settings {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+button {
+  font:
+    600 15px Figtree,
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-height: 40px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.seg {
+  display: inline-flex;
+}
+.seg button:first-child {
+  border-radius: 8px 0 0 8px;
+}
+.seg button:last-child {
+  border-radius: 0 8px 8px 0;
+  border-left: 0;
+}
+.settings button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+/* The card that explains the current point; sticks to the top while you scroll. */
+.detail {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: 14px 0;
+  padding: 12px 16px;
+  min-height: 78px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  align-items: baseline;
+}
+.detail .dw {
+  font:
+    400 24px/1.15 "Young Serif",
+    Georgia,
+    serif;
+}
+.detail .dt {
+  font-weight: 700;
+  color: #8a5a1f;
+}
+:root[data-theme="dark"] .detail .dt {
+  color: #f0c04f;
+}
+.detail .dt:not(:empty)::before {
+  content: "→ ";
+}
+.detail .dd {
+  flex-basis: 100%;
+  color: var(--dim);
+}
+.detail:not(.filled) .dd {
+  font-style: italic;
+}
+
+/* The triptych: three hinged panels in a wooden frame. */
+.trip {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  background: var(--frame);
+  border-radius: 12px;
+}
+@media (min-width: 980px) {
+  .trip {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .panel-C .items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.panel {
+  border-radius: 4px;
+  padding: 16px 14px 18px;
+  color: #2f281d;
+  height: 100%;
+}
+.panel-L {
+  background: #f7f1e3;
+  --acc: #b07a1c;
+  --acc-bg: rgba(201, 149, 42, 0.16);
+}
+.panel-C {
+  background: #f2f5ec;
+  --acc: #6a2c7d;
+  --acc-bg: rgba(106, 44, 125, 0.12);
+}
+.panel-R {
+  background: linear-gradient(180deg, #2d3548 0%, #1b202b 100%);
+  color: #eef1f4;
+  --acc: #f0c04f;
+  --acc-bg: rgba(240, 192, 79, 0.16);
+}
+.panel h2 {
+  font:
+    400 24px/1.1 "Young Serif",
+    Georgia,
+    serif;
+  margin: 0;
+}
+.panel .note {
+  font:
+    500 22px/1.2 Caveat,
+    cursive;
+  margin: 2px 0 8px;
+  opacity: 0.85;
+}
+.panel svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 979px) {
+  .panel svg {
+    max-height: 72vh;
+  }
+}
+.panel svg text {
+  font-family: Figtree, system-ui, sans-serif;
+}
+
+/* Points on the drawings. */
+.pt {
+  cursor: pointer;
+}
+.pt .hit {
+  fill: transparent;
+}
+.pt .halo {
+  fill: none;
+  stroke: var(--acc);
+  stroke-width: 4;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.pt.key .halo {
+  opacity: 0.6;
+}
+.pt .dot {
+  fill: var(--acc);
+  stroke: #ffffff;
+  stroke-width: 3;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.2s;
+}
+.pt.on .halo {
+  opacity: 1;
+  stroke-width: 6;
+}
+.pt.on .dot {
+  transform: scale(1.6);
+}
+.has-sel .pt:not(.on) {
+  opacity: 0.4;
+}
+.keyonly .pt:not(.key),
+.keyonly .items li:not(.key) {
+  display: none;
+}
+
+/* Name lists under each drawing. */
+.items {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.items button {
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+  padding: 7px 10px;
+  color: inherit;
+  border-color: rgba(127, 127, 127, 0.3);
+  display: block;
+}
+.items button .w {
+  display: block;
+  font-weight: 700;
+}
+.items button .t {
+  display: block;
+  font-weight: 400;
+  font-size: 14px;
+  opacity: 0.8;
+}
+.items li.key .w::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 7px;
+  border-radius: 50%;
+  border: 2px solid var(--acc);
+  vertical-align: 1px;
+}
+.items button:hover,
+.items button.on {
+  background: var(--acc-bg);
+  border-color: var(--acc);
+}
+
+.foot {
+  color: var(--dim);
+  font-size: 14px;
+  margin: 12px 2px 4px;
+}
+
+/* One gentle motion per panel: rain, rising sap, the vine's newest node. */
+.fall {
+  animation: fall 1.8s linear infinite;
+}
+.rise {
+  animation: rise 4s linear infinite;
+}
+.pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulse 2.4s ease-out infinite;
+}
+.d2 {
+  animation-delay: 0.6s;
+}
+.d3 {
+  animation-delay: 1.2s;
+}
+.d4 {
+  animation-delay: 2.2s;
+}
+@keyframes fall {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(70px);
+    opacity: 0;
+  }
+}
+@keyframes rise {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-580px);
+    opacity: 0;
+  }
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fall,
+  .rise,
+  .pulse {
+    animation: none;
+  }
+  .rise,
+  .pulse {
+    opacity: 0;
+  }
+}

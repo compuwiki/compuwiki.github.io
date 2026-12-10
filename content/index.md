@@ -10,7 +10,7 @@ For a browsable, interactive directory of operating systems, see the companion a
 ## Sections
 
 - [Cheatsheets](./cheatsheets/) — practical quick-reference sheets grouped by topic.
-- [Concepts](./concepts/) — CS fundamentals, OOP, data structures, exercises.
+- [Concepts](./concepts/) — CS fundamentals, OOP, data structures, AI, exercises.
 - [Web Development](./web-dev/) — concepts, best practices, history, and backend tutorials.
 - [Databases](./databases/) — SQL and NoSQL.
 - [Deployment](./deployment/) — DNS, Docker, Kubernetes, web servers.

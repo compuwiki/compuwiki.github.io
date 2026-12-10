@@ -409,6 +409,7 @@ The analogy is itself a trellis: it guides understanding while it grows. Once th
 
 ## Further reading
 
+- [Artificial Intelligence](../concepts/artificial-intelligence/) — the interactive triptych version of this essay (English / Español).
 - [microgpt by Andrej Karpathy](https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95) — the whole seed in code.
 - [Neuronpedia](https://www.neuronpedia.org/) — the herbarium of ideas found inside real models.
 - [[organic-vs-artificial-life|Organic Life vs Artificial Life]] — the same kind of mapping, from cell to body.

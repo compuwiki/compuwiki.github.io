@@ -19,6 +19,7 @@ Conceptual notes on computer science fundamentals, object-oriented design, and s
 ## Subsections
 
 - [Verbs of Computing](./verbs-of-computing/) — computing as a hierarchy of verbs, with an interactive diagram.
+- [Artificial Intelligence](./artificial-intelligence/) — how language models work, with an interactive triptych (English / Español).
 - [OOP](./oop/) — object-oriented design (reserved for upcoming content).
 - [Exercises](./exercises/) — applied practice problems.
 

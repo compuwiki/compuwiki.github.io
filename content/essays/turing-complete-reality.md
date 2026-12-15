@@ -6,9 +6,13 @@ tags:
   - philosophy
 ---
 
+Four tiny rules on a grid can, in principle, run any program you can write. So where else is computation hiding? Maybe everywhere.
+
 ## The Question Before the Machine
 
-Long before Alan Turing formalized the concept of universal computation in 1936, there was a question latent in mathematics: is there a single process capable of simulating any other process? Turing said yes. What he could not fully anticipate was whether that question extended beyond mathematics — into nature itself.
+Long before Alan Turing formalized the concept of universal computation in 1936, there was a question latent in mathematics: is there a single process capable of simulating any other process? Turing said yes.
+
+What he could not fully anticipate was whether that question extended beyond mathematics — into nature itself.
 
 ---
 
@@ -18,7 +22,9 @@ The Church-Turing thesis, in its standard formulation, is epistemological: anyth
 
 If this is correct, it is not merely a claim about computers. It is a claim about the structure of reality.
 
-The thesis carries a corollary: **no physical process can be more powerful than a Turing machine**. Which is to say — the universe, if it computes at all, computes within the same ceiling we built out of paper tape and transition tables. A strange humility in both directions: the machine is as powerful as the cosmos, and the cosmos no more powerful than the machine.
+The thesis carries a corollary: **no physical process can be more powerful than a Turing machine**.
+
+Which is to say — the universe, if it computes at all, computes within the same ceiling we built out of paper tape and transition tables. A strange humility in both directions: the machine is as powerful as the cosmos, and the cosmos no more powerful than the machine.
 
 ---
 
@@ -44,7 +50,9 @@ The Kabbalistic _Sefer Yetzirah_ describes creation through combinations of lett
 
 What these traditions sensed, and what modern physics now touches, is the possibility that **information is not derivative of matter — it is primary**.
 
-John Archibald Wheeler's phrase _"it from bit"_ captures this: every particle, every field, every force ultimately derives its existence from information-theoretic answers to yes-or-no questions. Not matter first, then information. Information first. Matter as its precipitate.
+John Archibald Wheeler's phrase _"it from bit"_ captures this: every particle, every field, every force ultimately derives its existence from information-theoretic answers to yes-or-no questions.
+
+Not matter first, then information. Information first. Matter as its precipitate.
 
 If reality is informational at its base, then Turing completeness is not a human invention. It is a _discovery_ — the uncovering of a structure that was always there, waiting in the rules of the simplest interactions.
 
@@ -58,7 +66,9 @@ If reality is Turing complete, several strange conclusions become hard to dismis
 
 **Consciousness may be convergent.** If the brain is a physical process, and physical processes are computationally equivalent, then minds may be what Turing completeness feels like from the inside — the same recursion, run through carbon instead of silicon, arriving at the same capacity to reflect on itself.
 
-**The universe has no shortcut.** Per Wolfram's **computational irreducibility**: if a system is computationally equivalent to a universal computer, no formula predicts its future state without running it step by step. The universe cannot be compressed below itself. Time is not a sequence of frames — it is the execution of the program. To know what comes next, you have to wait.
+**The universe has no shortcut.** Per Wolfram's **computational irreducibility**: if a system is computationally equivalent to a universal computer, no formula predicts its future state without running it step by step.
+
+The universe cannot be compressed below itself. Time is not a sequence of frames — it is the execution of the program. To know what comes next, you have to wait.
 
 **Discovery, not invention.** Every programming language, every circuit, every abstract machine is a lens. We did not invent computation. We found it, named it, and built instruments for reading it back to ourselves.
 

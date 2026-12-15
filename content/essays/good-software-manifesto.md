@@ -6,7 +6,7 @@ tags:
   - software
 ---
 
-## Overview
+Think of the last app that locked your files in, nagged you to sign up or quietly phoned home. Software can do better than that.
 
 Good software is more than features. It is freedom, trust, quality, and long-term usefulness.
 

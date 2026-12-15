@@ -6,13 +6,19 @@ tags:
   - philosophy
 ---
 
+Your brain and your laptop look nothing alike. Squint a little, though, and they start to follow the same blueprint.
+
 ![Two cartoon heads side by side — an organic human head with a visible brain, labelled ORGANIC, and a robot head with exposed circuitry, labelled ARTIFICIAL — on a teal riveted industrial background](./img/organic-vs-artificial.png)
 
 _Organic vs artificial — the same head, two substrates._
 
 ## Overview
 
-Biology spent four billion years on one trick: organize information into nested layers, each doing a job for the one above — **cell → tissue → organ → apparatus → body**. Computing rebuilds that ladder from scratch, in **hardware** and in **software**. This is not loose analogy: the field of **Artificial Life** (aLife), from von Neumann's self-replicating automata to Conway's _Game of Life_, was founded on the claim that life is a property of **organization**, not of carbon. Push the comparison down far enough and the substrate vanishes — a strand of DNA is a four-symbol code, a transistor holds a bit, a neuron fires or it doesn't. (See also [What Is Information?](https://interneto.github.io/post/what-is-info) and [Turing-Complete: A Discovery Inherent to Reality](turing-complete-reality).)
+Biology spent four billion years on one trick: organize information into nested layers, each doing a job for the one above — **cell → tissue → organ → apparatus → body**.
+
+Computing rebuilds that ladder from scratch, in **hardware** and in **software**. This is not loose analogy: the field of **Artificial Life** (aLife), from von Neumann's self-replicating automata to Conway's _Game of Life_, was founded on the claim that life is a property of **organization**, not of carbon.
+
+Push the comparison down far enough and the substrate vanishes — a strand of DNA is a four-symbol code, a transistor holds a bit, a neuron fires or it doesn't. (See also [What Is Information?](https://interneto.github.io/post/what-is-info) and [Turing-Complete: A Discovery Inherent to Reality](turing-complete-reality).)
 
 **TL;DR** — Organic and artificial life are one architecture in different materials. Read it **up** the ladder (cell → ecosystem) or **across** a single agent (sense, process, remember, decide, power, communicate); at the bottom both dissolve into **information**. Three parts: **I — the ladder** (by scale), **II — the agent** (by function), **III — the thesis** (why it's all information).
 
@@ -79,7 +85,9 @@ Each rung adds one idea the rung below cannot express:
 
 ### Beyond the body — populations and networks
 
-The ladder does not stop at the organism. Bodies form **populations**, populations form **ecosystems** — and computing rhymes: a network is a population of machines, a data center a colony, the internet the planetary ecosystem. Distributed and multi-agent systems are swarms, producing behavior no single member intends. The structure is **fractal**: a body is an apparatus of organs, yet also a single "cell" in a network — the same pattern, one scale up.
+The ladder does not stop at the organism. Bodies form **populations**, populations form **ecosystems** — and computing rhymes: a network is a population of machines, a data center a colony, the internet the planetary ecosystem. Distributed and multi-agent systems are swarms, producing behavior no single member intends.
+
+The structure is **fractal**: a body is an apparatus of organs, yet also a single "cell" in a network — the same pattern, one scale up.
 
 And populations are where the **code rewrites itself**: random **drift** (mutation and breeding; noise, bit-flips, crossover) filtered by **selection** (survival, or a fitness function that deletes the weak). Evolution is not a biology-only trick — it is what any population of imperfect copies does, on genes or in a genetic algorithm.
 
@@ -118,7 +126,9 @@ The core decides and emits a command — pure information — and whether it dri
 
 ### A head without arms
 
-The purest real example of a core without its tools is the AI assistant of the 2020s: a **head without arms**. It sees, hears, speaks, remembers, and reasons — yet cannot grasp a cup. Below, the **organic** head (a human) sits beside its **aLife** rebuild, each split into hardware and software. In wetware the two barely come apart — a neuron _is_ its own program; in silicon they cleanly separate, and the software splits again into **closed-source** (rented via API — OpenAI, Anthropic, Google as one) and **open-source** (weights you host yourself).
+The purest real example of a core without its tools is the AI assistant of the 2020s: a **head without arms**. It sees, hears, speaks, remembers, and reasons — yet cannot grasp a cup. Below, the **organic** head (a human) sits beside its **aLife** rebuild, each split into hardware and software.
+
+In wetware the two barely come apart — a neuron _is_ its own program; in silicon they cleanly separate, and the software splits again into **closed-source** (rented via API — OpenAI, Anthropic, Google as one) and **open-source** (weights you host yourself).
 
 | Faculty                    | Organic · Hardware        | Organic · Software               | aLife · Hardware       | aLife · Software                                                         |
 | -------------------------- | ------------------------- | -------------------------------- | ---------------------- | ------------------------------------------------------------------------ |

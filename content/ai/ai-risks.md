@@ -9,7 +9,7 @@ tags:
   - philosophy
 ---
 
-# The Risk of Relying on Artificial Intelligence: When We Stop Thinking for Ourselves
+When did you last check an answer an AI gave you? It's so quick and so fluent that checking feels like extra work, and that's where this essay begins.
 
 Artificial intelligence has become one of the most influential tools of our time. Its ability to answer questions, summarize information, generate content, and assist with complex problems is reshaping how we work, study, and make decisions.
 
@@ -17,7 +17,9 @@ Yet one risk is often overshadowed by technological enthusiasm: dependence on sy
 
 ## Blind Trust in a Black Box
 
-The first issue is trust. More people are treating AI responses as if they were verified truths. The convenience of an immediate answer weakens the impulse to compare sources, question arguments, or investigate independently.
+The first issue is trust. More people are treating AI responses as if they were verified truths.
+
+The convenience of an immediate answer weakens the impulse to compare sources, question arguments, or investigate independently.
 
 Modern AI systems still function largely as a black box. We understand their design and training in broad terms, but we cannot trace every internal step that leads to a specific output. In many cases, even their creators cannot fully explain why a model produced one conclusion rather than another.
 
@@ -29,11 +31,15 @@ The danger is not only that AI can be wrong. The deeper risk is that people stop
 
 The second issue is deeper, and perhaps more worrying: the gradual loss of cognitive training.
 
-Human intelligence does not grow by consuming answers alone. It develops through effort: searching for information, analyzing it, relating it to prior knowledge, detecting contradictions, and forming independent conclusions.
+Human intelligence does not grow by consuming answers alone.
+
+It develops through effort: searching for information, analyzing it, relating it to prior knowledge, detecting contradictions, and forming independent conclusions.
 
 When these tasks are repeatedly delegated to AI, part of that exercise disappears. The brain adapts to how it is used. Skills we train tend to strengthen; skills we neglect tend to deteriorate.
 
-The situation is comparable to eating. There is a difference between chewing and simply swallowing processed food. Chewing requires effort, time, and active participation. Thinking works the same way. When AI delivers information already summarized and organized, users can consume the result without participating in the intellectual process that produces understanding.
+The situation is comparable to eating. There is a difference between chewing and simply swallowing processed food. Chewing requires effort, time, and active participation. Thinking works the same way.
+
+When AI delivers information already summarized and organized, users can consume the result without participating in the intellectual process that produces understanding.
 
 In the short term, this feels efficient. In the long term, it may reduce our ability to reason independently, solve unfamiliar problems, and respond to situations where no ready-made answer exists.
 

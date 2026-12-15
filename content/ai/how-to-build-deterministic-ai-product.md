@@ -11,13 +11,9 @@ tags:
 
 Ask an AI for "a nice app" twice and you get two different apps. Here's how you get the one you meant.
 
-AI works best when the goal is specific and the constraints are explicit.
+AI works best when the goal is specific and the constraints are explicit. If the prompt is vague, the output will drift. If the idea is precise, AI can help produce a controlled product.
 
-If the prompt is vague, the output will drift. If the idea is precise, AI can help produce a controlled product.
-
-The key is not better generation. The key is a stable representation of the idea.
-
-Treat the idea as a specification, not as a loose prompt.
+The key is not better generation. The key is a stable representation of the idea: treat the idea as a specification, not as a loose prompt.
 
 ## Start with a product spec
 

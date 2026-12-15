@@ -4,11 +4,14 @@ title: Create a Wiki
 
 You're reading a wiki, so why not build your own?
 
-## Create a wiki
+## The two parts
 
-There are multiple ways to create a wiki, you need two parts: - the articles with information and styles. As frontend. - a database with collaboratos, logins and permissions. As backend. The database can be:
-_ Integrated: database in the same project like [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) or [ArchWiki](https://wiki.archlinux.org/) that use MediaWiki as CMS.
-_ External: database managed by an external application, by the same team or an external tea. Like [Hyprland wiki](https://wiki.hyprland.org/) that uses GitHub for hosting the website acting as database to manage collabaratos and commits.
+A wiki needs:
+
+- **A front end**: the articles and their styles.
+- **A back end**: somewhere to keep contributors, logins and permissions.
+
+The back end can be **built in**, like [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) and [ArchWiki](https://wiki.archlinux.org/), which run on MediaWiki. Or it can be **borrowed**, like the [Hyprland wiki](https://wiki.hyprland.org/), which lets GitHub handle contributors and changes.
 
 ## Note managers or personal wikis for [PKM](https://en.wikipedia.org/wiki/Personal_knowledge_management)
 
@@ -19,7 +22,7 @@ _ External: database managed by an external application, by the same team or an 
 - [Logseq](https://logseq.com/). Open-source platform for knowledge management and collaboration
 - [Org Mode](https://orgmode.org/). A GNU Emacs major mode for keeping notes, authoring documents, computational notebooks, literate programming, maintaining to-do lists, planning projects, and more — in a fast and effective plain text system.
 - [Obsidian.md](https://obsidian.md/). Local note manager (markdown) with graph viewer, links, searches and a multitude of plugins (extensions).
-  - Plugins for Obsian.md:
+  - Plugins for Obsidian.md:
   - [Obsidian Digital Garden](https://github.com/oleeskild/obsidian-digital-garden)
   - [Perlite](https://github.com/secure-77/Perlite).
 
@@ -34,7 +37,7 @@ _ External: database managed by an external application, by the same team or an 
 - [Retype](https://retype.com/).
 - [Vuepress - VueJS](https://vuepress.vuejs.org/)
 
-> Everyone uses Markdown
+> Fun fact: nearly all of these speak Markdown.
 
 ## Other applications to generate content
 
@@ -42,39 +45,39 @@ _ External: database managed by an external application, by the same team or an 
 
 - With relational database and PHP language on the server side.
   - [WordPress](https://wordpress.org/). The most used CMS in the world with some 810 million websites, 43% of all websites, has a multitude of extensions and a large community.
-  - [Drupal](https://www.drupal.org/). CMS similar to WordPress but simpler.
+  - [Drupal](https://www.drupal.org/). a powerful CMS, with a steeper learning curve than WordPress.
   - [Joomla](https://www.joomla.org/). Another CMS similar to the previous ones.
 - Without database (Flat-CMS):
   - [Grav](https://getgrav.org/). CMS that does not require a database, allows you to install plugins and is written in markdown. It also has in mind the use of a package installer.
 
 ### Wiki software
 
-- [DokuWiki](https://docWiki.org/). Software for creating wikis that does not require a database, easy to use and with markdown compatibility.
+- [DokuWiki](https://www.dokuwiki.org/). Software for creating wikis that does not require a database, easy to use and with markdown compatibility.
 - [MediaWiki](https://www.mediawiki.org/wiki/Download), Wikipedia page engine developed by Wikimedia (Wikipedia foundation). It requires of a relational database.
 - [TiddleWiki](https://tiddlywiki.com/), is a personal wiki in a single HTML file, without a database, allows you to organize information into notes and have a section of them. To save the content you have to generate a new file by pressing the "Save Wiki" button.
-- [FeatherWiki](https://feather.wiki/), is a much lighter feather ("feather") version of TiddlyWiki.
+- [FeatherWiki](https://feather.wiki/), is a much lighter take on the TiddlyWiki idea.
 - [Wiki.js](https://js.wiki/), the content is saved in markdown files and has an admin panel. It uses node.js environment which runs on the server side and requires a database
 
-> Note: all apps cited, except Obsidian.md and Notion are FOSS, but Obsidian plugins and notion JS client are open-source.
+> Not everything here is open source (Obsidian and Notion aren't), so check the license before you commit.
 
 ## Deploy and host webs
 
 ### Deployment of static websites
 
-Most websites have to pay for the server, however websites that are not database accurate can be deployed for free on the following platforms, with a default domain.
+If your wiki is static (no database), several platforms offer free tiers with a default domain.
 
-- [Cloudfare Pages](https://pages.cloudflare.com/)
+- [Cloudflare Pages](https://pages.cloudflare.com/)
 - [Codeberg Pages](https://codeberg.page/)
-- [Deply HQ](https://www.deployhq.com/)
+- [DeployHQ](https://www.deployhq.com/)
 - [Fly.io](https://fly.io/)
 - [GitHub Pages](https://pages.github.com/)
 - [GitLab Pages](https://docs.gitlab.com/ee/user/project/pages/)
 - [harp JS](https://harpjs.com/)
 - [Netlify](https://app.netlify.com/signup)
 - [Surge](https://surge.sh/)
-- [TIiny](https://tiiny.host/)
+- [Tiiny](https://tiiny.host/)
 
-## Referencias
+## References
 
 - [Documentation apps - Interneto](https://raindrop.io/Interneto/documentation-app-28730066)
 - [Documentation wikis - Interneto](https://raindrop.io/Interneto/documentation-wikis-28899661)

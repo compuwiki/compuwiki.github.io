@@ -8,7 +8,7 @@ Publishing your own corner of the internet is easier than it looks. Here are the
 
 - Front-end (client side):
   - [HTML (Hyper Text Markup Language)](https://html.spec.whatwg.org/)
-  - [CSS (Cascadian Style Sheet)](https://www.w3.org/TR/CSS/#css)
+  - [CSS (Cascading Style Sheet)](https://www.w3.org/TR/CSS/#css)
   - [JS (Javascript)](https://javascript.info/)
 
 - Back-end (server side):
@@ -20,34 +20,34 @@ Publishing your own corner of the internet is easier than it looks. Here are the
   - [Java](https://www.java.com/en/)
   - [Bash](https://www.gnu.org/software/bash/)
 
-_Web browsers only show websites (HTML, CSS, JS) and has an integrated JS engine. In the backend you can use any language that the server machine can compile._
+Your browser only understands HTML, CSS and JavaScript (it has a JS engine built in). On the server you can use any language the machine can run.
 
 ## Methods to create a website
 
 ### Traditional method
 
-Use the Trinity (HTML, CSS, JS) in the frontend and write the backend in PHP with SQL (TSQl, MySQL) to connect to the database management system running a web server on a machine.
+Write the front end with the classic trio (HTML, CSS, JS) and the back end in PHP, which talks to a SQL database such as MySQL through your web server.
 
 ### Modern methods, [web framework](https://en.wikipedia.org/wiki/Web_framework)
 
 - Front-end frameworks
   - [React](https://react.dev/): JavaScript library for building user interfaces
     - Next.js: for building server-rendered and client-rendered React apps
-  - [Angular](https://angular.io): for building complex and feature-rich apps with Typescript
+  - [Angular](https://angular.dev): for building complex and feature-rich apps with Typescript
   - Vue.js: for building user interfaces and apps with JS
 
 - Back-end frameworks
   - [NestJS](https://nestjs.com/): JS framework for building RESTful APIs, microservices and backend apps
   - [Django](https://www.djangoproject.com/): high-level Python framework
   - [Express.js](http://expressjs.com/): web framework for Node.js
-  - [Ruby on rails](https://rubyonrails.org/): web framework for the Ruby
+  - [Ruby on Rails](https://rubyonrails.org/): web framework for Ruby
 
 - Full-stack frameworks
   - [Laravel](https://laravel.com/): PHP framework with Model-View-Controller
   - [Meteor](https://www.meteor.com/): full-stack JavaScript framework
   - [Spring Framework](https://spring.io/projects/spring-framework): Java-based framework
   - [ASP.NET](https://dotnet.microsoft.com/en-us/apps/aspnet): framework for building web apps and services with .NET and C#
-  - [Nuxt JS](https://nuxtjs.org/): VUe full-stack framework for web apps
+  - [Nuxt JS](https://nuxtjs.org/): Vue full-stack framework for web apps
 
 - Static-Site-Generators (SSG)
   - [Docsify](https://docsify.js.org/#/): SSG written in JS
@@ -73,8 +73,8 @@ Use the Trinity (HTML, CSS, JS) in the frontend and write the backend in PHP wit
   - Only HTML, CSS, JS
 
 - With database (dynamic website):
-  - Relational database management system (RDBMS): SQL (MariadDb, MySQL, PostgresSQL)
-  - No relational (with API): [httpie.io](https://httpie.io/), [postman](https://www.postman.com/), [solo.io](https://www.solo.io/), [Sequin.io](https://www.sequin.io/), [Bartkessels Getit](https://getit.bartkessels.net/), [Apollo Graph QL](https://www.apollographql.com/)
+  - Relational database management system (RDBMS): SQL (MariaDB, MySQL, PostgreSQL)
+  - Non-relational and API tools: [httpie.io](https://httpie.io/), [postman](https://www.postman.com/), [solo.io](https://www.solo.io/), [Sequin.io](https://www.sequin.io/), [Bartkessels Getit](https://getit.bartkessels.net/), [Apollo Graph QL](https://www.apollographql.com/)
 
 ## References
 

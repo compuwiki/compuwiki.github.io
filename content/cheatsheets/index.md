@@ -101,14 +101,14 @@ Practical reference sheets — code-heavy, copy-paste-ready. Most are sourced fr
 
 Annotated reference configs in each tool's native syntax — copy any block directly into your real config.
 
-| File                                                   | Topic                                     |
-| ------------------------------------------------------ | ----------------------------------------- |
-| [config/.editorconfig](config/.editorconfig)           | EditorConfig — cross-editor style rules   |
-| [config/.gitconfig](config/.gitconfig)                 | Git — user, aliases, conditional includes |
-| [config/docker-compose.yml](config/docker-compose.yml) | Docker Compose v2                         |
-| [config/nginx.conf](config/nginx.conf)                 | nginx — http/server/location, TLS, proxy  |
-| [config/ssh_config](config/ssh_config)                 | OpenSSH client — Host blocks, forwards    |
-| [config/tmux.conf](config/tmux.conf)                   | tmux — prefix, panes, status, plugins     |
+| File                                                  | Topic                                     |
+| ----------------------------------------------------- | ----------------------------------------- |
+| [config/.editorconfig](config/editorconfig.md)        | EditorConfig — cross-editor style rules   |
+| [config/.gitconfig](config/gitconfig.md)              | Git — user, aliases, conditional includes |
+| [config/docker-compose.yml](config/docker-compose.md) | Docker Compose v2                         |
+| [config/nginx.conf](config/nginx-conf.md)             | nginx — http/server/location, TLS, proxy  |
+| [config/ssh_config](config/ssh-config.md)             | OpenSSH client — Host blocks, forwards    |
+| [config/tmux.conf](config/tmux.md)                    | tmux — prefix, panes, status, plugins     |
 
 ## Tree
 

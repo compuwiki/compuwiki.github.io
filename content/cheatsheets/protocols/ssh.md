@@ -4,7 +4,7 @@ title: SSH
 
 Secure Shell — encrypted remote login, file transfer, and tunneling. TCP port **22** by default.
 
-> For client config syntax, see [config/ssh_config](../config/ssh_config). This file is about the protocol and CLI usage.
+> For client config syntax, see [config/ssh_config](../config/ssh-config.md). This file is about the protocol and CLI usage.
 
 ## Quickstart
 

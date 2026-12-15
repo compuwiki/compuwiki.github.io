@@ -15,14 +15,6 @@ One thing to get straight first: **REST is a style of API**. All REST APIs are A
 
 ## 📊 Connection Technology Comparison Table
 
-- **Use REST APIs** if you are building standard CRUD web applications, public-facing developer APIs, or traditional web services where reliable caching is critical.
-- **Use MCP** if you are building autonomous AI agents, custom Copilots, or providing contextual tools and data sources to a Large Language Model (like Claude or GPT-powered systems).
-- **Use GraphQL** if you are building complex frontend applications or mobile apps that need to stitch together specific data points from dozens of different database tables in a single network trip.
-- **Use gRPC** if you are designing a backend architecture with closed microservices that require ultra-low latency, strict type-safety, and massive internal data throughput.
-- **Use WebSockets** if your application relies on instant updates, such as collaborative text editors, live multiplayer games, chat apps, or financial dashboards with fast-moving ticker data.
-
-## 📊 Connection Technology Comparison Table
-
 | **Technology**                     | **What is it?**                                                                                       | **Advantages 👍**                                                                                                                  | **Disadvantages 👎**                                                                                                                                                         |
 | ---------------------------------- | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **REST API**                       | The traditional web standard based on fixed URLs (e.g., `/users`) and standard HTTP methods.          | • Very easy to learn and implement. • Universally compatible with the internet. • Excellent, mature caching mechanisms.            | • Over-fetching (brings extra data) or under-fetching (missing data). • Requires many separate queries. • Highly rigid structure.                                            |
@@ -33,7 +25,7 @@ One thing to get straight first: **REST is a style of API**. All REST APIs are A
 
 ## 💡 When to use which? (Architectural Decision Guide)
 
-Choosing the wrong tool can lead to sluggish performance, bloated cloud bills, or a nightmare developer experience. Use this quick scanning guide to map your project to the right technology:
+Pick the wrong one and you pay for it in slow pages, big cloud bills or painful debugging. Match your project here:
 
 - **Use REST APIs** if you are building standard CRUD web applications, public-facing developer APIs, or traditional web services where reliable caching is critical.
 - **Use MCP** if you are building autonomous AI agents, custom Copilots, or providing contextual tools and data sources to a Large Language Model (like Claude or GPT-powered systems).

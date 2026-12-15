@@ -2,7 +2,7 @@
 title: Programming
 ---
 
-Auto-generated section index for navigation.
+Syntax refreshers for when you switch languages and your fingers haven't caught up.
 
 ## Pages
 

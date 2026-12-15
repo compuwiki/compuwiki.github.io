@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../essays/global-black-box-ai
 title: "From Egregore to Global Black Box"
 description: Artificial intelligence is less a rupture than an escalation. A planetary system that absorbs attention, compresses signals, and returns behavior, culture, and power in transformed form.
 created: 2026-06-06

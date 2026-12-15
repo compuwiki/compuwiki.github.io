@@ -2,7 +2,7 @@
 title: Types of Websites
 ---
 
-# Types of Websites
+A blog, a wiki and a shop are all websites, but they're very different animals. Here's one way to sort them.
 
 - By number of collaborators:
   - One: individual

@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI as a Tree — interactive triptych</title>
+    <meta
+      name="description"
+      content="Interactive triptych: how a language model works, explained as a tree. English and Spanish."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&family=Caveat:wght@500&display=swap"
+    />
+    <link rel="stylesheet" href="ai-tree-triptych.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="intro">
+          <h1 data-i18n="title"></h1>
+          <p data-i18n="sub"></p>
+        </div>
+        <div class="settings">
+          <div class="seg" role="group" aria-label="Language / Idioma">
+            <button type="button" id="lang-en" aria-pressed="true">EN</button
+            ><button type="button" id="lang-es" aria-pressed="false">ES</button>
+          </div>
+          <button
+            type="button"
+            class="toggle"
+            id="keyBtn"
+            aria-pressed="false"
+            data-i18n="keyOnly"
+          ></button>
+        </div>
+      </header>
+      <div class="detail" id="detail" aria-live="polite">
+        <div class="dw"></div>
+        <div class="dt"></div>
+        <div class="dd"></div>
+      </div>
+      <main class="trip">
+        <section class="panel panel-L">
+          <h2 data-i18n="p1"></h2>
+          <p class="note" data-i18n="n1"></p>
+          <svg id="svg-L" viewBox="320 200 580 1580" role="group" aria-label="Origin drawing">
+            <circle cx="800" cy="300" r="50" fill="#f0c04f" />
+            <g stroke="#e0a93a" stroke-width="4" stroke-linecap="round">
+              <path
+                d="M800 228v-20M800 372v20M728 300h-20M872 300h20M749 249l-14-14M851 351l14 14M851 249l14-14M749 351l-14 14"
+              />
+            </g>
+            <g fill="#fffdf6" stroke="#2f281d" stroke-width="2">
+              <path d="M490 300 a34 30 0 0 1 40 -40 a40 36 0 0 1 72 6 a30 28 0 0 1 22 52 Z" />
+            </g>
+            <g stroke="#6fb3cc" stroke-width="4" stroke-linecap="round">
+              <path d="M520 330l-6 18M560 334l-6 18M600 330l-6 18M540 372l-6 18M580 376l-6 18" />
+            </g>
+            <circle cx="536" cy="438" r="7" fill="#c9952a" />
+            <circle cx="566" cy="452" r="7" fill="#4f8f5b" />
+            <circle cx="592" cy="434" r="7" fill="#8f48a6" />
+            <path
+              d="M340 1760 V640 L610 480 L880 640 V1760"
+              fill="none"
+              stroke="#2f281d"
+              stroke-width="2.5"
+            />
+            <g stroke="#b9ab8c" stroke-width="1.5" stroke-dasharray="6 8">
+              <path d="M475 560 V1560M745 560 V1560M340 640 H880" />
+            </g>
+            <path
+              d="M340 1560 C460 1544 560 1574 700 1556 S840 1550 880 1560 V1760 H340Z"
+              fill="#8a6a4a"
+            />
+            <ellipse
+              cx="520"
+              cy="1660"
+              rx="30"
+              ry="19"
+              fill="#d8b07a"
+              stroke="#2f281d"
+              stroke-width="2"
+              transform="rotate(-14 520 1660)"
+            />
+            <g stroke="#f3e3b5" stroke-width="2.5" fill="none">
+              <path d="M650 1640 C665 1660 680 1620 695 1640 S725 1660 740 1640" />
+              <path d="M650 1680 C665 1660 680 1700 695 1680 S725 1660 740 1680" />
+              <path d="M660 1648v26M680 1636v40M700 1648v28M720 1636v40" />
+            </g>
+            <path
+              d="M596 1560 C600 1300 602 1100 606 900 L620 900 C622 1100 624 1300 628 1560Z"
+              fill="#8a6040"
+            />
+            <g stroke="#a0784e" stroke-width="4"><path d="M540 900 V1560M680 900 V1560" /></g>
+            <g stroke="#a0784e" stroke-width="2">
+              <path d="M540 1050 H680M540 1200 H680M540 1350 H680" />
+            </g>
+            <g stroke="#2f281d" stroke-width="2">
+              <path d="M600 1046 l8 8M600 1196 l8 8M600 1346 l8 8" />
+            </g>
+            <g fill="#7cc47f" fill-opacity=".6" stroke="#4f8f5b" stroke-width="2">
+              <circle cx="612" cy="800" r="122" />
+              <circle cx="526" cy="850" r="66" />
+              <circle cx="700" cy="846" r="72" />
+            </g>
+            <g stroke="#8a6040" stroke-width="5" stroke-linecap="round">
+              <path d="M580 870 L500 930M650 880 L740 940" />
+            </g>
+            <g fill="#e8d4b0" stroke="#8a6040" stroke-width="2">
+              <circle cx="770" cy="1390" r="50" />
+            </g>
+            <g fill="none" stroke="#8a6040" stroke-width="2">
+              <circle cx="770" cy="1390" r="37" />
+              <circle cx="770" cy="1390" r="24" />
+              <circle cx="770" cy="1390" r="11" />
+            </g>
+            <g stroke="#2f281d" stroke-width="2" fill="none"><path d="M380 1300 V1460 H510" /></g>
+            <path
+              d="M384 1452 C440 1452 446 1316 506 1312"
+              stroke="#c9952a"
+              stroke-width="4"
+              fill="none"
+            />
+            <circle cx="770" cy="962" r="22" fill="#8f48a6" />
+            <g fill="#c9952a">
+              <path d="M742 918 l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1z" />
+              <path d="M772 912 l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1z" />
+              <path d="M802 918 l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1z" />
+            </g>
+            <g fill="#fffdf6" stroke="#2f281d" stroke-width="2">
+              <path d="M384 1000 Q402 990 420 1000 V1036 Q402 1026 384 1036Z" />
+              <path d="M420 1000 Q438 990 456 1000 V1036 Q438 1026 420 1036Z" />
+            </g>
+            <g fill="none" stroke="#2f281d" stroke-width="2.5">
+              <path d="M760 1510 h56 v34 h-56z" />
+              <path d="M816 1516 l34 -22" />
+              <path d="M770 1510 q18 -26 36 0" />
+            </g>
+            <g stroke="#6fb3cc" stroke-width="3" stroke-linecap="round">
+              <path d="M852 1500 l6 12M860 1494 l10 10" />
+            </g>
+            <g
+              class="anim"
+              aria-hidden="true"
+              stroke="#6fb3cc"
+              stroke-width="4"
+              stroke-linecap="round"
+            >
+              <path class="fall" d="M522 400l-4 12" />
+              <path class="fall d2" d="M562 404l-4 12" />
+              <path class="fall d3" d="M602 400l-4 12" />
+            </g>
+            <g class="pts"></g>
+          </svg>
+          <ul class="items" id="list-L"></ul>
+        </section>
+        <section class="panel panel-C">
+          <h2 data-i18n="p2"></h2>
+          <p class="note" data-i18n="n2"></p>
+          <svg id="svg-C" viewBox="430 90 1040 1730" role="group" aria-label="Living tree drawing">
+            <path
+              d="M40 1382 C300 1370 620 1392 940 1378 S1600 1370 1840 1384"
+              stroke="#8a6a4a"
+              stroke-width="3"
+              fill="none"
+            />
+            <path
+              d="M450 1380 C620 1392 800 1372 940 1378 S1300 1388 1440 1380 V1840 H450Z"
+              fill="#8a6a4a"
+            />
+            <g stroke="#f3e3b5" stroke-width="2" fill="none" opacity=".9">
+              <path d="M820 1580 C720 1620 640 1660 520 1690 S500 1700 470 1680" />
+              <path d="M1060 1580 C1180 1640 1300 1660 1420 1700 S1430 1690 1430 1690" />
+              <path d="M940 1640 C900 1700 820 1720 700 1750" />
+            </g>
+            <g stroke="#5e3f27" stroke-width="10" fill="none" stroke-linecap="round">
+              <path d="M910 1380 C880 1470 850 1530 820 1580" />
+              <path d="M940 1380 V1640" />
+              <path d="M970 1380 C1000 1470 1030 1530 1060 1580" />
+            </g>
+            <g fill="#fffdf6" stroke="#2f281d" stroke-width="2">
+              <rect x="786" y="1584" width="68" height="34" rx="8" />
+              <rect x="906" y="1644" width="68" height="34" rx="8" />
+              <rect x="1026" y="1584" width="68" height="34" rx="8" />
+            </g>
+            <g
+              font-family="Figtree,sans-serif"
+              font-size="20"
+              font-weight="700"
+              fill="#2f281d"
+              text-anchor="middle"
+            >
+              <text x="820" y="1608" id="tk1">El</text>
+              <text x="940" y="1668" id="tk2">perro</text>
+              <text x="1060" y="1608" id="tk3">come</text>
+            </g>
+            <g fill="#f2a7b8">
+              <circle cx="1110" cy="1612" r="8" />
+              <circle cx="1124" cy="1604" r="8" />
+              <circle cx="1120" cy="1620" r="8" />
+            </g>
+            <path
+              d="M560 1724 C590 1704 620 1744 650 1724 S700 1704 730 1726"
+              stroke="#e98fa3"
+              stroke-width="13"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <rect x="860" y="740" width="160" height="640" rx="22" fill="#a77a52" />
+            <g stroke="#f0c04f" stroke-width="2.5" stroke-dasharray="5 7">
+              <path d="M895 760V1370M940 760V1370M985 760V1370" />
+            </g>
+            <g stroke="#5e3f27" stroke-width="2">
+              <path d="M864 900H1016M864 1040H1016M864 1180H1016M864 1320H1016" />
+            </g>
+            <g fill="none" stroke="#f0c04f" stroke-width="3">
+              <path d="M895 890 Q918 862 940 890" />
+              <path d="M895 890 Q940 850 985 890" />
+              <path d="M940 890 Q962 862 985 890" />
+              <path d="M895 1030 Q918 1002 940 1030" />
+              <path d="M895 1030 Q940 990 985 1030" />
+              <path d="M940 1030 Q962 1002 985 1030" />
+              <path d="M895 1170 Q918 1142 940 1170" />
+              <path d="M895 1170 Q940 1130 985 1170" />
+              <path d="M940 1170 Q962 1142 985 1170" />
+              <path d="M895 1310 Q918 1282 940 1310" />
+              <path d="M895 1310 Q940 1270 985 1310" />
+              <path d="M940 1310 Q962 1282 985 1310" />
+            </g>
+            <g fill="#4f8f5b" stroke="#7cc47f" stroke-width="2">
+              <rect x="884" y="960" width="22" height="18" rx="4" />
+              <rect x="929" y="960" width="22" height="18" rx="4" />
+              <rect x="974" y="960" width="22" height="18" rx="4" />
+              <rect x="884" y="1100" width="22" height="18" rx="4" />
+              <rect x="929" y="1100" width="22" height="18" rx="4" />
+              <rect x="974" y="1100" width="22" height="18" rx="4" />
+              <rect x="884" y="1240" width="22" height="18" rx="4" />
+              <rect x="929" y="1240" width="22" height="18" rx="4" />
+              <rect x="974" y="1240" width="22" height="18" rx="4" />
+            </g>
+            <g fill="#f0c04f">
+              <circle cx="895" cy="1210" r="6" />
+              <circle cx="940" cy="1070" r="6" />
+              <circle cx="985" cy="930" r="6" />
+            </g>
+            <g fill="#7cc47f" fill-opacity=".5" stroke="#4f8f5b" stroke-width="2.5">
+              <circle cx="940" cy="470" r="300" />
+              <circle cx="740" cy="560" r="150" />
+              <circle cx="1140" cy="540" r="160" />
+              <circle cx="940" cy="300" r="190" />
+            </g>
+            <g stroke="#8a6040" stroke-width="12" stroke-linecap="round" fill="none">
+              <path d="M920 760 C880 680 820 640 760 610" />
+              <path d="M960 760 C1020 690 1080 650 1150 620" />
+            </g>
+            <path
+              d="M1150 620 C1200 600 1210 640 1250 616"
+              stroke="#a0784e"
+              stroke-width="7"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <path
+              d="M1250 616 C1290 598 1300 640 1330 628 S1380 610 1410 636"
+              stroke="#3c8a4d"
+              stroke-width="7"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <g fill="none" stroke="#6b7c70" stroke-width="2.5" stroke-dasharray="5 6">
+              <path d="M1330 628 C1340 590 1352 560 1372 540" />
+              <path d="M1330 628 C1342 670 1354 700 1372 720" />
+            </g>
+            <g fill="#f3f6ee" stroke="#6b7c70" stroke-width="2.5">
+              <circle cx="1376" cy="536" r="9" />
+              <circle cx="1376" cy="724" r="9" />
+            </g>
+            <g fill="#6a2c7d">
+              <circle cx="1250" cy="616" r="12" />
+              <circle cx="1330" cy="628" r="12" />
+              <circle cx="1410" cy="636" r="12" />
+            </g>
+            <circle cx="1352" cy="428" r="20" fill="#f0c04f" />
+            <path
+              d="M1350 446 a18 16 0 0 1 22 -22 a22 20 0 0 1 40 4 a16 16 0 0 1 10 30 Z"
+              fill="#fffdf6"
+              stroke="#2f281d"
+              stroke-width="2"
+            />
+            <g>
+              <ellipse cx="560" cy="400" rx="20" ry="13" fill="#f0c04f" />
+              <path d="M552 390v20M564 389v22" stroke="#2f281d" stroke-width="4" />
+              <ellipse
+                cx="554"
+                cy="382"
+                rx="12"
+                ry="7"
+                fill="#ffffff"
+                stroke="#2f281d"
+                stroke-width="1.5"
+              />
+            </g>
+            <path
+              d="M596 724 C610 712 624 734 640 722"
+              stroke="#7bbf3e"
+              stroke-width="9"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <g>
+              <ellipse cx="676" cy="680" rx="14" ry="8" fill="#e0a93a" />
+              <path d="M670 674v12M678 673v14" stroke="#2f281d" stroke-width="3" />
+              <path d="M660 676 l-8 -6" stroke="#2f281d" stroke-width="2" />
+            </g>
+            <g stroke="#2f281d" stroke-width="1.5" fill="none" stroke-dasharray="3 5">
+              <path d="M690 676 C740 640 760 600 760 560" />
+            </g>
+            <path
+              d="M1160 370 L1270 340"
+              stroke="#8a6040"
+              stroke-width="7"
+              stroke-linecap="round"
+            />
+            <g>
+              <ellipse cx="1240" cy="318" rx="24" ry="15" fill="#3f6fb5" />
+              <circle cx="1222" cy="306" r="10" fill="#3f6fb5" />
+              <path d="M1212 306 l-10 4 l10 3z" fill="#e0a93a" />
+              <path d="M1256 314 l18 -8 l-2 12z" fill="#2f558d" />
+            </g>
+            <g fill="#2b2118">
+              <ellipse cx="1030" cy="1066" rx="6" ry="4" />
+              <ellipse cx="1032" cy="1100" rx="6" ry="4" />
+              <ellipse cx="1030" cy="1134" rx="6" ry="4" />
+            </g>
+            <g fill="#2b2118">
+              <ellipse cx="1160" cy="1372" rx="6" ry="4" />
+              <ellipse cx="1190" cy="1368" rx="6" ry="4" />
+              <ellipse cx="1220" cy="1372" rx="6" ry="4" />
+              <ellipse cx="1250" cy="1366" rx="6" ry="4" />
+            </g>
+            <g class="anim" aria-hidden="true" fill="#f0c04f">
+              <circle class="rise" cx="895" cy="1360" r="7" />
+              <circle class="rise d2" cx="940" cy="1360" r="7" />
+              <circle class="rise d3" cx="985" cy="1360" r="7" />
+              <circle class="rise d4" cx="940" cy="1360" r="7" />
+            </g>
+            <circle
+              class="pulse"
+              cx="1410"
+              cy="636"
+              r="12"
+              fill="none"
+              stroke="#6a2c7d"
+              stroke-width="3"
+            />
+            <g class="pts"></g>
+          </svg>
+          <ul class="items" id="list-C"></ul>
+        </section>
+        <section class="panel panel-R">
+          <h2 data-i18n="p3"></h2>
+          <p class="note" data-i18n="n3"></p>
+          <svg id="svg-R" viewBox="40 170 580 1650" role="group" aria-label="Consequences drawing">
+            <path d="M150 200 a54 54 0 1 0 40 92 a44 44 0 1 1 -40 -92z" fill="#e6e1c8" />
+            <g fill="#6f9c78">
+              <circle cx="150" cy="370" r="34" />
+              <circle cx="270" cy="370" r="34" />
+              <circle cx="390" cy="370" r="34" />
+              <circle cx="150" cy="490" r="34" />
+              <circle cx="270" cy="490" r="34" />
+              <circle cx="390" cy="490" r="34" />
+            </g>
+            <g fill="#8a6040">
+              <rect x="145" y="400" width="10" height="34" />
+              <rect x="265" y="400" width="10" height="34" />
+              <rect x="385" y="400" width="10" height="34" />
+              <rect x="145" y="520" width="10" height="34" />
+              <rect x="265" y="520" width="10" height="34" />
+              <rect x="385" y="520" width="10" height="34" />
+            </g>
+            <path d="M90 562 H460" stroke="#c9d3dc" stroke-width="2" />
+            <path d="M100 752 H160 L166 712 H94Z" fill="#9a6a44" />
+            <path
+              d="M130 714 C130 690 136 670 146 652"
+              stroke="#8a6040"
+              stroke-width="4"
+              fill="none"
+            />
+            <ellipse
+              cx="122"
+              cy="676"
+              rx="13"
+              ry="6"
+              fill="#7cc47f"
+              transform="rotate(-30 122 676)"
+            />
+            <ellipse
+              cx="150"
+              cy="660"
+              rx="13"
+              ry="6"
+              fill="#6f9c78"
+              transform="rotate(25 150 660)"
+            />
+            <path d="M300 760 V680" stroke="#8a6040" stroke-width="8" />
+            <circle cx="300" cy="656" r="40" fill="#6f9c78" />
+            <path
+              d="M306 700 C330 690 344 676 356 660"
+              stroke="#c9b48a"
+              stroke-width="5"
+              fill="none"
+            />
+            <rect
+              x="298"
+              y="694"
+              width="16"
+              height="10"
+              fill="#f0c04f"
+              transform="rotate(-25 306 699)"
+            />
+            <circle cx="362" cy="650" r="18" fill="#b9d36a" />
+            <path d="M454 760 H514 L508 734 H460Z" fill="#9a6a44" />
+            <path
+              d="M484 734 C480 720 490 712 484 700"
+              stroke="#8a6040"
+              stroke-width="4"
+              fill="none"
+            />
+            <ellipse cx="474" cy="702" rx="16" ry="9" fill="#6f9c78" />
+            <ellipse cx="496" cy="694" rx="16" ry="9" fill="#7cc47f" />
+            <circle cx="140" cy="960" r="34" fill="#8f48a6" />
+            <circle cx="140" cy="960" r="25" fill="#d9c3e0" />
+            <g fill="#eef1f4" stroke="#c9d3dc" stroke-width="2">
+              <path d="M270 940 Q296 930 322 940 V990 Q296 980 270 990Z" />
+              <path d="M322 940 Q348 930 374 940 V990 Q348 980 322 990Z" />
+            </g>
+            <circle cx="296" cy="962" r="9" fill="#6f9c78" />
+            <g stroke="#8b98a6" stroke-width="2"><path d="M332 954h32M332 966h28M332 978h32" /></g>
+            <circle cx="160" cy="1170" r="34" fill="none" stroke="#c9d3dc" stroke-width="6" />
+            <path
+              d="M184 1194 L222 1232"
+              stroke="#c9d3dc"
+              stroke-width="10"
+              stroke-linecap="round"
+            />
+            <g fill="#f0c04f">
+              <circle cx="150" cy="1162" r="5" />
+              <circle cx="168" cy="1176" r="5" />
+            </g>
+            <path
+              d="M392 1210 L450 1152"
+              stroke="#c9d3dc"
+              stroke-width="6"
+              stroke-linecap="round"
+            />
+            <path d="M450 1152 L470 1132" stroke="#eef1f4" stroke-width="3" />
+            <g fill="#c9d3dc" opacity=".85">
+              <ellipse cx="300" cy="1262" rx="64" ry="20" />
+              <ellipse cx="330" cy="1250" rx="40" ry="20" />
+            </g>
+            <g stroke="#6fb3cc" stroke-width="3" stroke-linecap="round">
+              <path d="M270 1290l-4 12M300 1292l-4 12M330 1290l-4 12" />
+            </g>
+            <g fill="#5f8f6a">
+              <circle cx="250" cy="1340" r="24" />
+              <circle cx="300" cy="1330" r="28" />
+              <circle cx="350" cy="1342" r="22" />
+            </g>
+            <path
+              d="M90 1490 C104 1474 118 1500 132 1484 S154 1474 162 1488"
+              stroke="#e0614f"
+              stroke-width="11"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <path d="M440 1580 V1500" stroke="#8a6040" stroke-width="8" />
+            <path d="M440 1520 L480 1470" stroke="#8a6040" stroke-width="5" />
+            <circle cx="440" cy="1480" r="36" fill="#5f8f6a" />
+            <circle cx="480" cy="1462" r="16" fill="#c9cf62" />
+            <path d="M520 1640 L540 1610 L562 1640 L548 1660 Z" fill="#9a6a44" />
+            <path d="M500 1660 L526 1626" stroke="#9a6a44" stroke-width="6" />
+            <path d="M540 1612 V1550" stroke="#8a6040" stroke-width="6" />
+            <circle cx="540" cy="1532" r="28" fill="#6f9c78" />
+            <g stroke="#8a6040" stroke-width="3" fill="none">
+              <path
+                d="M540 1640 C530 1660 520 1670 506 1676M546 1640 C556 1662 566 1670 580 1676"
+              />
+            </g>
+            <path d="M240 1720 V1630" stroke="#8a6040" stroke-width="8" />
+            <circle cx="240" cy="1610" r="34" fill="#3d5a44" />
+            <g stroke="#79b061" stroke-width="5" fill="none" stroke-linecap="round">
+              <path d="M40 1800 C80 1740 120 1780 160 1720 S220 1640 236 1600" />
+              <path d="M60 1810 C120 1760 180 1800 240 1740 S300 1680 330 1720" />
+              <path d="M200 1810 C240 1770 300 1790 340 1750" />
+            </g>
+            <g fill="#79b061">
+              <ellipse cx="120" cy="1760" rx="12" ry="6" />
+              <ellipse cx="200" cy="1680" rx="12" ry="6" />
+              <ellipse cx="290" cy="1720" rx="12" ry="6" />
+              <ellipse cx="226" cy="1630" rx="10" ry="5" />
+            </g>
+            <ellipse cx="480" cy="1784" rx="70" ry="16" fill="#6fa6b8" opacity=".6" />
+            <g fill="#ffffff">
+              <rect x="446" y="1772" width="10" height="10" />
+              <rect x="462" y="1776" width="12" height="12" />
+              <rect x="482" y="1770" width="10" height="10" />
+              <rect x="498" y="1778" width="10" height="10" />
+            </g>
+            <g class="pts"></g>
+          </svg>
+          <ul class="items" id="list-R"></ul>
+        </section>
+      </main>
+      <p class="foot" data-i18n="foot"></p>
+    </div>
+    <script src="ai-tree-triptych.js"></script>
+  </body>
+</html>

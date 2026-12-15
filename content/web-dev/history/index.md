@@ -2,7 +2,7 @@
 title: History
 ---
 
-Auto-generated section index for navigation.
+The web has a surprisingly short history for something so big. Here's how you got the one you use.
 
 ## Pages
 

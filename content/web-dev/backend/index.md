@@ -3,7 +3,7 @@ title: Backend
 tags: [backend, asp-net, java-spring]
 ---
 
-Framework-specific backend tutorials.
+The backend is the part you never see and always depend on. These tutorials walk you through building one with real frameworks.
 
 ## ASP.NET
 

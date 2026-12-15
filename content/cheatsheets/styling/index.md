@@ -2,7 +2,7 @@
 title: Styling
 ---
 
-Auto-generated section index for navigation.
+Make it look the way you meant it to.
 
 ## Pages
 

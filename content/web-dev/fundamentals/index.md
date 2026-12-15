@@ -2,7 +2,7 @@
 title: Fundamentals
 ---
 
-Auto-generated section index for navigation.
+Before picking a framework, it helps to know what you're building and where it runs. Start with these.
 
 ## Pages
 

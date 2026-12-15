@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../essays/ai-as-a-tree
 title: "AI as a Tree"
 description: An illustrated field guide to one analogy — a language model is not built piece by piece but grown, like a tree — from soil and water to fruit, ecosystem and where the analogy breaks.
 created: 2026-12-03
@@ -11,6 +13,16 @@ cssclasses:
 ---
 
 _A model like Claude is not assembled part by part: it is grown._ You plant a simple seed, water it with an enormous amount of text, and a tree grows whose fruit are the answers. This is the whole analogy: from the environment to the seed, from the fruit to the ecosystem — and where it stops working.
+
+## Explore the tree
+
+Hover over or tap any point to see what it stands for. **Main parts only** hides the details; **EN / ES** switches the language. Then read on for the full story.
+
+<iframe src="./ai-tree-triptych.html" title="AI as a Tree interactive triptych" style="width:100%;height:85vh;min-height:640px;border:1px solid var(--lightgray);border-radius:8px"></iframe>
+
+<a href="./ai-tree-triptych.html" data-router-ignore>Open the triptych full screen</a>
+
+## The whole tree at a glance
 
 <figure class="tree-fig tree-hero">
 <svg viewBox="0 0 640 520" role="img" aria-label="A tree whose parts stand for the parts of an AI model">
@@ -58,7 +70,7 @@ _A model like Claude is not assembled part by part: it is grown._ You plant a si
 7. **Fruit** — the answer.
 8. **Soil** — the hardware.
 
-See also [[organic-vs-artificial-life|Organic Life vs Artificial Life]], which runs the same kind of mapping from cell to body.
+See also [Organic Life vs Artificial Life](../essays/organic-vs-artificial-life.md), which runs the same kind of mapping from cell to body.
 
 ---
 
@@ -409,8 +421,8 @@ The analogy is itself a trellis: it guides understanding while it grows. Once th
 
 ## Further reading
 
-- [Artificial Intelligence](../concepts/artificial-intelligence/) — the interactive triptych version of this essay (English / Español).
+- [Artificial Intelligence](./index.md) — the rest of the AI section.
 - [microgpt by Andrej Karpathy](https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95) — the whole seed in code.
 - [Neuronpedia](https://www.neuronpedia.org/) — the herbarium of ideas found inside real models.
-- [[organic-vs-artificial-life|Organic Life vs Artificial Life]] — the same kind of mapping, from cell to body.
+- [Organic Life vs Artificial Life](../essays/organic-vs-artificial-life.md) — the same kind of mapping, from cell to body.
 - [[global-black-box-ai|From Egregore to Global Black Box]] and [[ai-risks|AI risks]] — what is at stake when the tree escapes the gardener.

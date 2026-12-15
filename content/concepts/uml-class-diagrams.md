@@ -3,7 +3,7 @@ title: UML Class Diagrams
 tags: [uml, oop, design]
 ---
 
-UML class diagrams are visual tools for understanding the structure and relationships between classes in an object-oriented software system. They provide a clear graphical representation of how classes interact.
+A picture can show you in seconds what would take pages of code to explain. **UML class diagrams** draw the classes in an object-oriented system and how they relate to each other.
 
 ## 1. Classes
 

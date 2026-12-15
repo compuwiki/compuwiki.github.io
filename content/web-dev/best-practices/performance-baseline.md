@@ -2,7 +2,9 @@
 title: Performance Baseline
 ---
 
-# /docs/PERFORMANCE_BASELINE.md
+People leave slow pages. Set a minimum bar early and you won't have to rescue the project later.
+
+You can copy it into your project as `docs/PERFORMANCE_BASELINE.md`.
 
 ## Budgets
 

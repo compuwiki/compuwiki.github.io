@@ -2,7 +2,9 @@
 title: Comments and Documentation
 ---
 
-# /docs/COMMENTS_AND_DOCS.md
+Future you will open this code and wonder who wrote it. Be kind to that person.
+
+You can copy it into your project as `docs/COMMENTS_AND_DOCS.md`.
 
 ## Purpose
 

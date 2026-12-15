@@ -2,7 +2,7 @@
 title: Software
 ---
 
-Auto-generated section index for navigation.
+Which one should you use? These tables help you decide.
 
 ## Pages
 

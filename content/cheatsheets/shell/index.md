@@ -2,7 +2,7 @@
 title: Shell
 ---
 
-Auto-generated section index for navigation.
+Your direct line to the operating system.
 
 ## Pages
 

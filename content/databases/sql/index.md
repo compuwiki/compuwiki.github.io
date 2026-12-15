@@ -2,11 +2,11 @@
 title: SQL
 ---
 
-Auto-generated section index for navigation.
+SQL has been asking databases questions since the 1970s and it's still the one to learn first. Start here.
 
 ## Pages
 
-- [Sql Database](./sql-database.md)
-- [Sql Subquery](./sql-subquery.md)
-- [Sql Types](./sql-types.md)
-- [T Sql Summary](./t-sql-summary.md)
+- [SQL Database](./sql-database.md)
+- [SQL Subqueries](./sql-subquery.md)
+- [SQL Types](./sql-types.md)
+- [T-SQL Summary](./t-sql-summary.md)

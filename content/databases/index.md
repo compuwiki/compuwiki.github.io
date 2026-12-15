@@ -3,7 +3,7 @@ title: Databases
 tags: [database, sql, nosql]
 ---
 
-A database is a structured system for storing, managing, and retrieving information. They underpin nearly every modern application.
+Every time you log in, buy something or scroll a feed, a database is doing the remembering. It's a system for storing, managing and retrieving information, and nearly every app you use has one behind it.
 
 ## Key concepts
 

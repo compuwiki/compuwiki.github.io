@@ -2,7 +2,7 @@
 title: Text Processing
 ---
 
-Auto-generated section index for navigation.
+Slice, search and reshape text without opening an editor.
 
 ## Pages
 

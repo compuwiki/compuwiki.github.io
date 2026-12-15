@@ -3,7 +3,7 @@ title: Stack and Queue
 tags: [data-structures, fundamentals]
 ---
 
-Stacks and queues are linear data structures that differ in how elements are added and removed.
+Your undo button and the line at a print server are the same kind of idea with one twist. **Stacks** and **queues** both hold items in order; they differ in which one comes out next.
 
 ## Stack (LIFO)
 

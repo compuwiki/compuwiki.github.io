@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../essays/how-to-build-deterministic-ai-product
 title: How to Build a Deterministic AI UI Product
 description: Turning a specific UI idea into a controlled output product with AI
 created: 2026-06-08
@@ -7,7 +9,7 @@ tags:
   - software
 ---
 
-# How to Build a Deterministic AI UI Product
+Ask an AI for "a nice app" twice and you get two different apps. Here's how you get the one you meant.
 
 AI works best when the goal is specific and the constraints are explicit.
 

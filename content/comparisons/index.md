@@ -2,9 +2,7 @@
 title: Comparisons
 ---
 
-# Index
-
-## Software
+Two tools that seem to do the same thing rarely do. These tables show where they differ, so you can choose with your eyes open.
 
 - [AI Automation Design Ecosystem](./software/ai-automation-design-ecosystem.md)
 - [Casting](./software/casting.md)

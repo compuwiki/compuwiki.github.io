@@ -2,7 +2,7 @@
 title: Editors
 ---
 
-Auto-generated section index for navigation.
+Everyone has a favourite editor. Find the shortcuts for yours.
 
 ## Pages
 

@@ -7,7 +7,7 @@ tags:
   - software
 ---
 
-Major milestones in computer hardware and software, listed in reverse chronological order (newest to oldest).
+The computer in your pocket has a long family tree. Scroll back through the big hardware and software milestones, newest first.
 
 Years are unique (no repetition): events in the same year are stacked under that single year node.
 

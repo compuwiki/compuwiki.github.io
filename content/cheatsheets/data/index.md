@@ -2,7 +2,7 @@
 title: Data
 ---
 
-Auto-generated section index for navigation.
+The formats your programs use to talk to each other.
 
 ## Pages
 

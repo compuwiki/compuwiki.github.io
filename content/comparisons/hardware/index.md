@@ -2,7 +2,7 @@
 title: Hardware
 ---
 
-Auto-generated section index for navigation.
+Specs on paper, side by side.
 
 ## Pages
 

@@ -2,9 +2,7 @@
 title: Deploy Website
 ---
 
-# Deploy Website
-
-To deploy a website to internet you need a web server configured to serve.
+Your site works on your laptop. To let the rest of the world see it, you need a web server set up to serve it.
 
 ## Server
 

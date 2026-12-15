@@ -2,9 +2,7 @@
 title: Connect MySQL from a Spring Java Project
 ---
 
-# Guide: Connect MySQL from a Spring Java Project Deployed on Tomcat
-
-This guide explains how to connect a Maven + Spring Java project (deployed on Apache Tomcat) to a local MySQL database running in XAMPP.
+Your Java app is running and your data is sitting in MySQL. Here's how you introduce them: a Maven + Spring project on Apache Tomcat, talking to a local MySQL database in XAMPP.
 
 ## 1. Start MySQL in XAMPP
 

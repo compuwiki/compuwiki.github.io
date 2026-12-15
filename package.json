@@ -58,7 +58,7 @@
     "hast-util-to-string": "^3.0.1",
     "is-absolute-url": "^5.0.0",
     "js-yaml": "^5.6.0",
-    "katex": "^0.17.0",
+    "katex": "^0.19.1",
     "lightningcss": "^1.33.0",
     "mdast-util-find-and-replace": "^3.0.5",
     "mdast-util-to-hast": "^13.2.2",

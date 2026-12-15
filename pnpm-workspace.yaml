@@ -4,3 +4,4 @@ allowBuilds:
   sharp: true
 overrides:
   "satori>fflate": 0.7.5
+  katex: ^0.19.1

@@ -10,7 +10,7 @@ You click an icon and an app opens. Behind that click, a whole tower of software
 
 ## Overview
 
-Every operating system is a stack — a vertical tower of software layers, each one building on the layer below. When you click an icon and an app opens, you are triggering a chain of calls that travels from your application code down through the desktop environment, display server, system libraries, kernel, and into hardware. What differs between Linux, Windows, and macOS is not the concept but the specific components in each layer and how modular or monolithic the design is.
+Every operating system is a stack of layers, each one building on the one below. Your click travels from the app down through the desktop environment, display server, system libraries, kernel, and into hardware. What differs between Linux, Windows, and macOS is not the concept but the specific components in each layer and how modular or monolithic the design is.
 
 Linux is the most layered and interchangeable: nearly every component can be swapped independently. Windows is designed as a cohesive product where each layer is tightly integrated. macOS sits in the middle: a hybrid kernel and proprietary frameworks, but with roots in open-source BSD and Mach.
 

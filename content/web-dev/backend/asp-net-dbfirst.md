@@ -4,7 +4,7 @@ title: ASP.NET MVC with Authentication and DB-First
 
 Already have a database and need an app on top of it, with logins and roles? This walkthrough is for you.
 
-Goal: Build an ASP.NET Core MVC application with Entity Framework Core that manages domain entities with role-based authentication and authorization.
+You'll build an ASP.NET Core MVC app with Entity Framework Core (EF Core). **DB-first** means the database comes first and your C# classes are generated from it.
 
 ## 1. Create the MVC Project
 
@@ -14,7 +14,7 @@ Goal: Build an ASP.NET Core MVC application with Entity Framework Core that mana
 
 ## 2. Add Dependencies
 
-Install EF Core + Identity packages compatible with .NET 8.
+Install the EF Core and Identity packages that match .NET 8. Identity is the built-in system for users, logins and roles.
 
 ## 3. Configure Connection Strings
 
@@ -22,7 +22,7 @@ In `appsettings.json`, define one or two connection strings depending on whether
 
 ## 4. Reverse Engineer Models and DbContext
 
-Use **EF Core Power Tools** or `Scaffold-DbContext`.
+Here's the fun part: your classes write themselves. Use **EF Core Power Tools** or `Scaffold-DbContext`.
 
 Example:
 

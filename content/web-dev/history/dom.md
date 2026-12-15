@@ -4,16 +4,22 @@ title: Document Object Model (DOM)
 
 Every time a page changes without reloading, something is editing a tree in your browser's memory. That tree is the DOM.
 
-## Document Object Model (DOM)
+## A tree of objects
 
-The Document Object Model (DOM) is a programming interface for HTML and XML documents. It represents the structure of a web page as a tree-like structure, where each element in the document is represented as a node in the tree.
+The **Document Object Model** (DOM) is a programming interface for HTML and XML documents. Your browser reads the page and builds a tree from it: each element, piece of text, image, link or form becomes a **node**.
 
-In the DOM, each node in the tree is an object with properties and methods that can be manipulated through code. These nodes can represent different types of elements in the document, such as text, images, links, forms, and more.
+Every node is an object with properties and methods, so your code can read it and change it.
 
-The DOM is commonly used in client-side web development to dynamically manipulate the contents of a web page based on user input or other events. For example, JavaScript can be used to traverse the DOM and modify the properties of individual elements, such as changing the text content of a heading or adding a new element to the page.
+## Why you care
 
-Overall, the DOM provides a powerful and flexible way for developers to interact with and manipulate the contents of a web page, making it a fundamental part of modern web development.
+JavaScript walks this tree to react to what you do: change a heading's text, add an item to a list, hide a menu.
+
+```js
+document.querySelector("h1").textContent = "Hello, tree"
+```
+
+Try it in your browser's developer console on any page with a heading. Reload and it's gone: you only changed your own copy.
 
 ## References
 
-- https://en.wikipedia.org/wiki/Document_Object_Model
+- [Document Object Model (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)

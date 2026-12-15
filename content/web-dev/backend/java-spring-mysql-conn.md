@@ -10,7 +10,7 @@ Your Java app is running and your data is sitting in MySQL. Here's how you intro
 2. Start **Apache** and **MySQL**.
 3. Open **phpMyAdmin** (`http://localhost/phpmyadmin`).
 
-Create a database user and grant privileges, then create a sample database (`animaldb`) and table.
+Create a sample database (`animaldb`) and a table, then a user with privileges on it.
 
 ## 2. Create a Spring Project
 
@@ -59,7 +59,7 @@ If you use Maven, include the MySQL connector in `pom.xml`:
 
 ## 6. Three-Layer Architecture
 
-Typical layering:
+Each layer has one job, so you can change one without breaking the rest:
 
 - Entity (Model)
 - Repository
@@ -94,7 +94,7 @@ public class Animal {
 
 ```java
 @Repository
-public interface AnimalRepository extends JpaRepository<Animal, Long> {
+public interface AnimalRepository extends JpaRepository<Animal, Integer> {
 }
 ```
 

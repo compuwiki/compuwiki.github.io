@@ -30,7 +30,7 @@ Which is to say — the universe, if it computes at all, computes within the sam
 
 ## Nature Computes
 
-Cellular automata, Conway's Game of Life, reaction-diffusion systems, protein folding, flocking behavior, prime sieves in the distribution of galaxies: nature does not merely behave — it _processes_. Rules applied locally produce global patterns of irreducible complexity. This is not metaphor.
+Cellular automata, Conway's Game of Life, reaction-diffusion systems, protein folding, flocking behavior: nature does not merely behave — it _processes_. Rules applied locally produce global patterns of irreducible complexity. This is not metaphor.
 
 Conway's Game of Life — four rules on a grid — is Turing complete. So is Rule 110, one of Wolfram's elementary cellular automata. So, famously, is a single billiard ball bouncing through a carefully arranged field of reflectors.
 

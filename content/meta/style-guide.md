@@ -17,4 +17,4 @@ Informal but precise, curious, and enthusiastic about the topic. Not encyclopedi
 
 ## Language
 
-English is the main language. A Spanish version may come later under `content/es/`.
+Pages are written in English. A full Spanish version isn't planned: your browser's translator works well enough, and two copies would be hard to keep in step.

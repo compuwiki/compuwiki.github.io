@@ -77,7 +77,7 @@ The roles are scale-free — **Unit → Group → Function → Coordination → 
 
 Each rung adds one idea the rung below cannot express:
 
-- **Cell** — the unit is already **digital**: DNA is a four-letter code at 2 bits per base, and Conway's _Game of Life_ shows three rules over identical cells suffice for full Turing-completeness.
+- **Cell** — the unit is already **digital**: DNA is a four-letter code at 2 bits per base, and Conway's _Game of Life_ shows four rules over identical cells suffice for full Turing-completeness.
 - **Tissue** — identical units fall into a **pattern**; the pattern, not the material, is what matters.
 - **Organ** — the first level where you can name a **function** without the wiring: "the eye sees," "the parser parses."
 - **Apparatus** — organs cooperate by **protocol** (hormones, buses, network handshakes). Coordination _is_ a protocol. (See [Operating System Layer Stack](../concepts/os-layer-stack).)
@@ -195,7 +195,7 @@ So the climb from cell to ecosystem is not a metaphor computing borrowed from bi
 
 **Elsewhere**
 
-- [Conway's Game of Life](https://conwaylife.com/) — life-like behavior from three rules over cells
+- [Conway's Game of Life](https://conwaylife.com/) — life-like behavior from four rules over cells
 - [Von Neumann universal constructor](https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor) — self-replication predicted before DNA
 - [Christopher Langton & Artificial Life](https://en.wikipedia.org/wiki/Artificial_life) — the founding claim that life is organization
 - [Genetic algorithm](https://en.wikipedia.org/wiki/Genetic_algorithm) — evolution as a search and optimization method

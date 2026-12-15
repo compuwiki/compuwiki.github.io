@@ -2,7 +2,7 @@
 title: Query
 ---
 
-Auto-generated section index for navigation.
+Ask precise questions, get precise answers.
 
 ## Pages
 

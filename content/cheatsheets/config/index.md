@@ -2,7 +2,7 @@
 title: Config
 ---
 
-Auto-generated section index for navigation.
+The small files that decide how your tools behave.
 
 ## Pages
 

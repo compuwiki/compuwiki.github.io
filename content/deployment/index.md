@@ -3,7 +3,7 @@ title: Deployment
 tags: [deploy, infrastructure, devops]
 ---
 
-Deployment is the process of installing, configuring, and running software in a production environment. This section covers the core concepts and tools.
+"It works on my machine" is where the fun starts. Deployment is everything you do to get your software installed, configured and running where other people can use it.
 
 ## Pages
 

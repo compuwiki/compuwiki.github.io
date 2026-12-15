@@ -2,9 +2,7 @@
 title: Types of Servers
 ---
 
-# Types of Servers
-
-Servers can be categorized into various types based on their functions and roles in a network. Here are some common types of servers:
+"Server" sounds like one big machine in a cold room, but it really means a job: answering requests. Here are the common ones.
 
 - Web server: A web server is a server that stores, processes, and delivers web pages to clients over the internet or intranet. It responds to requests from web browsers by serving web pages, images, videos, and other content.
 

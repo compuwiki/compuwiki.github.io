@@ -2,7 +2,7 @@
 title: Create a Website
 ---
 
-# Create a Website
+Publishing your own corner of the internet is easier than it looks. Here are the steps and choices.
 
 ## By [Client–server model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model)
 

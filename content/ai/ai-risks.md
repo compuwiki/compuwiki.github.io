@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../essays/ai-risks
 title: AI Risks
 description: The Risks of Relying on Artificial Intelligence
 created: 2026-06-08

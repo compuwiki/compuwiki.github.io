@@ -2,7 +2,7 @@
 title: Automation
 ---
 
-Auto-generated section index for navigation.
+Let the computer do the boring part for you.
 
 ## Pages
 

@@ -2,7 +2,9 @@
 title: Cross-Platform
 ---
 
-# /docs/CROSS_PLATFORM.md
+Write it once, run it everywhere: a lovely dream with some fine print.
+
+You can copy this page into your project as `docs/CROSS_PLATFORM.md`.
 
 ## Targets
 

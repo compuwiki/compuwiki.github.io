@@ -3,10 +3,11 @@ title: Concepts
 tags: [cs, fundamentals, oop]
 ---
 
-Conceptual notes on computer science fundamentals, object-oriented design, and small exercises.
+The ideas underneath everything else. Learn these once and every new tool you meet looks a lot less mysterious.
 
 ## Pages
 
+- [APIs](./api.md)
 - [UML Class Diagrams](./uml-class-diagrams.md)
 - [Stack and Queue](./stack-and-queue.md)
 - [OSI Model](./osi-model.md)
@@ -19,14 +20,7 @@ Conceptual notes on computer science fundamentals, object-oriented design, and s
 ## Subsections
 
 - [Verbs of Computing](./verbs-of-computing/) — computing as a hierarchy of verbs, with an interactive diagram.
-- [Artificial Intelligence](./artificial-intelligence/) — how language models work, with an interactive triptych (English / Español).
 - [OOP](./oop/) — object-oriented design (reserved for upcoming content).
-- [Exercises](./exercises/) — applied practice problems.
-
-## Exercises
-
-- [Person List (C# File I/O)](./exercises/person-list-csharp.md)
-- [UML Diagram — Digital Store](./exercises/uml-store-diagram.md)
 
 ## External
 

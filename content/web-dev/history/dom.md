@@ -2,6 +2,8 @@
 title: Document Object Model (DOM)
 ---
 
+Every time a page changes without reloading, something is editing a tree in your browser's memory. That tree is the DOM.
+
 ## Document Object Model (DOM)
 
 The Document Object Model (DOM) is a programming interface for HTML and XML documents. It represents the structure of a web page as a tree-like structure, where each element in the document is represented as a node in the tree.

@@ -2,11 +2,11 @@
 title: Best Practices
 ---
 
-Auto-generated section index for navigation.
+The habits that save you at 3 a.m. Borrow these checklists for your own projects.
 
 ## Pages
 
-- [Ai Agent Rules](./ai-agent-rules.md)
+- [AI Agent Rules](./ai-agent-rules.md)
 - [Comments And Docs](./comments-and-docs.md)
 - [Deploy Web](./deploy-web.md)
 - [Performance Baseline](./performance-baseline.md)

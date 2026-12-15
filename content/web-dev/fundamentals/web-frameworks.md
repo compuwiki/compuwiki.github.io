@@ -2,7 +2,7 @@
 title: Web Frameworks
 ---
 
-# Web Frameworks
+Nobody wants to rebuild login forms from scratch. Frameworks give you a head start; the trick is picking the right one.
 
 | Name                | Type                       | Main Language | Architecture       | Integrated Database | Supported Databases                   | Data Access            | Map / Geospatial Support      | PWA / Offline | Learning Curve | Typical Deployment Cost |
 | ------------------- | -------------------------- | ------------- | ------------------ | ------------------- | ------------------------------------- | ---------------------- | ----------------------------- | ------------- | -------------- | ----------------------- |

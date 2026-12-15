@@ -3,7 +3,7 @@ title: NoSQL
 tags: [database, nosql]
 ---
 
-NoSQL ("Not Only SQL") is a family of database approaches designed to handle large volumes of data with flexible, distributed structures. Unlike relational databases, NoSQL avoids rigid schemas and strict key/table dependencies.
+What if your data doesn't fit neatly into rows and columns? NoSQL ("Not Only SQL") is a family of databases built for large volumes of data with flexible, distributed structures, without the rigid schemas of relational databases.
 
 ## Key characteristics
 

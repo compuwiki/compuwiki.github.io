@@ -2,7 +2,7 @@
 title: ASP.NET MVC with Authentication and DB-First
 ---
 
-# ASP.NET MVC with Authentication and DB-First
+Already have a database and need an app on top of it, with logins and roles? This walkthrough is for you.
 
 Goal: Build an ASP.NET Core MVC application with Entity Framework Core that manages domain entities with role-based authentication and authorization.
 

@@ -5,6 +5,7 @@ This document defines how content is organized under `content/` and how new page
 ## Structure
 
 - `content/index.md`: global landing page.
+- `content/ai/`: language models, AI risks and building with AI.
 - `content/cheatsheets/`: quick-reference, command-heavy notes.
 - `content/concepts/`: fundamentals and conceptual explanations.
 - `content/web-dev/`: web topics, backend/frontend concepts, best practices, history.
@@ -12,7 +13,8 @@ This document defines how content is organized under `content/` and how new page
 - `content/deployment/`: infrastructure and runtime topics.
 - `content/comparisons/`: side-by-side technical comparisons.
 - `content/essays/`: opinion, philosophy, and conceptual essays (longer-form, less reference-oriented).
-- `content/meta/`: notes about the wiki itself (drafts, scratchpad, formatting helpers).
+- `content/meta/`: notes about the wiki itself, including the [style guide](content/meta/style-guide.md).
+- `content/private/`: kept in the repository, not published.
 
 ## Folder Rules
 

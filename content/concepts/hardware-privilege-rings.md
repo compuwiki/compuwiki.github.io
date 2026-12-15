@@ -7,11 +7,7 @@ tags:
 hardwareRings: true
 ---
 
-Every modern computer enforces a hierarchy of **privilege levels** — concentric layers
-of control where each inner layer can see and override everything above it, but not the
-reverse. Most people only ever interact with the outermost layer: the applications they
-run. Underneath sit the kernel, firmware, and a set of management processors that are
-effectively invisible to the operating system itself.
+There's a computer inside your computer, and your operating system can't see it. Machines are organized in **privilege levels**: concentric layers of control where each inner one can see and override the ones outside it, but not the reverse. You mostly live in the outermost layer, with your apps. Underneath sit the kernel, firmware and management processors.
 
 The classic teaching model is the **x86 protection rings** (Ring 0–3). Reality is deeper.
 Below the kernel live the hypervisor (Ring −1), System Management Mode (Ring −2), and the

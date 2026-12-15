@@ -6,6 +6,8 @@ tags:
   - systems
 ---
 
+You click an icon and an app opens. Behind that click, a whole tower of software just went to work.
+
 ## Overview
 
 Every operating system is a stack — a vertical tower of software layers, each one building on the layer below. When you click an icon and an app opens, you are triggering a chain of calls that travels from your application code down through the desktop environment, display server, system libraries, kernel, and into hardware. What differs between Linux, Windows, and macOS is not the concept but the specific components in each layer and how modular or monolithic the design is.
@@ -107,7 +109,7 @@ The top of the stack. Applications link against the system APIs and run within t
 
 ## Further Reading
 
-- [Verbs of Computing](./verbs-of-computing/) — interactive map of what each OS layer *does*, as verbs built from simpler verbs
+- [Verbs of Computing](./verbs-of-computing/) — interactive map of what each OS layer _does_, as verbs built from simpler verbs
 - [OS & Distro Directory](https://compuwiki.github.io/os-database) — companion interactive directory to browse, filter, and compare operating systems side by side
 - [OSDev Wiki — OS Concepts](https://wiki.osdev.org/Main_Page) — deep technical reference for OS internals
 - [The Linux Documentation Project](https://tldp.org/) — guides on the Linux kernel and system components

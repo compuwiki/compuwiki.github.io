@@ -2,7 +2,7 @@
 title: Protocols
 ---
 
-Auto-generated section index for navigation.
+The agreements that let two machines understand each other.
 
 ## Pages
 

@@ -2,7 +2,9 @@
 title: AI Agent Rules
 ---
 
-# /docs/AI_AGENT_RULES.md
+A coding agent is fast and eager, which is exactly why you want to tell it the rules first.
+
+You can copy it into your project as `docs/AI_AGENT_RULES.md`.
 
 ## Interpretation
 

@@ -3,7 +3,7 @@ title: OSI Model
 tags: [networking, fundamentals, protocols]
 ---
 
-The **Open Systems Interconnection (OSI) model** is a conceptual framework that standardizes the functions of a telecommunication or computing system into seven abstraction layers. Each layer serves the one above it and is served by the one below.
+When a message leaves your phone and shows up on someone else's screen, a lot of different jobs happen in between. The **Open Systems Interconnection (OSI) model** splits them into seven layers, each one serving the layer above it, so you can tell _where_ something is broken.
 
 ## The Seven Layers
 

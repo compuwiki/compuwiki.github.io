@@ -2,7 +2,7 @@
 title: CLI
 ---
 
-Auto-generated section index for navigation.
+Tools that do a lot with one line, once you know the line.
 
 ## Pages
 

@@ -2,7 +2,9 @@
 title: Project Structure
 ---
 
-# /docs/PROJECT_STRUCTURE.md
+A good folder layout means you find things without thinking.
+
+You can copy it into your project as `docs/PROJECT_STRUCTURE.md`.
 
 ## Layout
 

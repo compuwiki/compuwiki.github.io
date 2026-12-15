@@ -6,6 +6,8 @@ tags:
   - systems
 ---
 
+Getting a file from here to there sounds trivial until you count the ways to do it.
+
 Every time you plug in a USB drive, back up your phone, or push files to a remote server, you are using one of several distinct transfer methods — each with different speeds, range, and security trade-offs.
 
 ## Wired Transfers

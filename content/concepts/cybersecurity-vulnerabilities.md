@@ -6,7 +6,7 @@ tags:
   - security
 ---
 
-Reported vulnerabilities keep rising every year — not because security is getting worse, but because there is more software, more researchers, and better tooling to find flaws. What matters is not volume, but which ones are actually exploitable in your environment.
+Every year brings a record pile of security flaws, and only a small part of them is ever used against anyone. Knowing which is which is the interesting bit. The counts climb because there's more software, more researchers and better tools to find flaws; what matters for you is which ones can be exploited where you are.
 
 **Contents**
 

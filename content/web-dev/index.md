@@ -3,7 +3,7 @@ title: Web Development
 tags: [web, frontend, backend]
 ---
 
-Web development concepts, best practices, history, and backend framework tutorials. For language and markup quick-references (HTML, CSS, JS, Markdown, XML), see the [cheatsheets repo](https://github.com/David7ce-user/dev-hub).
+You use the web all day; here you get to see how it's put together. You'll find the basics, good habits, some history and backend tutorials. For HTML, CSS, JS or Markdown syntax, grab the [cheatsheets repo](https://github.com/David7ce-user/dev-hub).
 
 ## Sections
 

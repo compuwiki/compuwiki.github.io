@@ -2,7 +2,9 @@
 title: Security Baseline
 ---
 
-# /docs/SECURITY_BASELINE.md
+Put a site online and bots will come knocking. These are the locks to fit first.
+
+You can copy it into your project as `docs/SECURITY_BASELINE.md`.
 
 ## Principles
 

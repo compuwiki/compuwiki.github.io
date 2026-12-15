@@ -2,7 +2,7 @@
 title: Markup
 ---
 
-Auto-generated section index for navigation.
+Write plain text, get structured documents.
 
 ## Pages
 

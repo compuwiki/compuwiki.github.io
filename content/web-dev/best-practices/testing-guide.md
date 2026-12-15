@@ -2,7 +2,9 @@
 title: Testing Guide
 ---
 
-# /docs/TESTING_GUIDE.md
+Tests let you change code without holding your breath.
+
+You can copy it into your project as `docs/TESTING_GUIDE.md`.
 
 ## Scope
 
